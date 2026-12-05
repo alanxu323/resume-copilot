@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#d9d5d5">
+<title>Resume Copilot</title><link rel="stylesheet" href="/styles.css"><script src="/renderer.js" defer></script></head>
+<body>
+<a class="skip" href="#panel">Skip to content</a>
+<header class="masthead">
+  <p class="wordmark"><span>resume</span><span class="dash" aria-hidden="true">—</span><span>copilot</span></p>
+  <nav class="steps" aria-label="Steps">
+    <button data-view="sources"><span class="step-no">01</span><span class="step-name">Materials</span><span class="step-count" id="nSources">0</span></button>
+    <button data-view="library"><span class="step-no">02</span><span class="step-name">Evidence</span><span class="step-count" id="nFacts">0</span></button>
+    <button data-view="graph"><span class="step-no">03</span><span class="step-name">Map</span></button>
+    <button data-view="draft"><span class="step-no">04</span><span class="step-name">Resume</span></button>
+  </nav>
+  <fieldset id="mode" class="mode">
+    <legend class="visually-hidden">Mode</legend>
+    <label><input type="radio" name="mode" value="scratch"><span>From scratch</span></label>
+    <label><input type="radio" name="mode" value="improve"><span>Improve a resume</span></label>
+  </fieldset>
+</header>
+<main class="page">
+  <header class="page-head">
+    <div class="page-title"><p class="kicker" id="view-index">01 / 04</p><h1 id="view-title" tabindex="-1">Materials</h1></div>
+    <p class="lede" id="view-lede"></p>
+  </header>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <div id="panel"></div>
+</main>
+<footer class="colophon"><span>Local workspace · 127.0.0.1</span><span>Your files never leave this computer</span></footer>
+<dialog id="inspector" aria-labelledby="dialogTitle"><header><div><p class="kicker">Source</p><h2 id="dialogTitle">Source</h2></div><button id="close" class="ghost" aria-label="Close source">Close</button></header><div id="lines"></div></dialog>
+</body></html>

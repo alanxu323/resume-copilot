@@ -1,0 +1,25 @@
+{
+  "name": "resume-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local workspace for building a resume from reviewable source evidence.",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "dev": "node app/server.js",
+    "test": "node --test app/main.test.js test/workspace.test.js"
+  },
+  "dependencies": {
+    "docx": "^9.5.1",
+    "jszip": "^3.10.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "app/",
+    "assets/default-ats.docx",
+    "README.md",
+    "test/"
+  ]
+}

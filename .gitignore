@@ -1,0 +1,23 @@
+node_modules/
+.resume-workspace/
+.raw-workspace/
+.resume-copilot-state.json
+/raw/
+/wiki/
+/ai-resume/
+/exports/
+/uploads/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+dist/
+release/
+.claude/
+# Only the bundled reference and synthetic Word fixtures belong in source control.
+*.docx
+*.pdf
+!assets/default-ats.docx
+!test/template/modern-template.docx
+!test/original-resume/alex-carter-resume.docx
